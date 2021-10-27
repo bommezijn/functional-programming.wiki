@@ -1,0 +1,16 @@
+```JSON
+[
+  {
+    "date": "2021-10-25",
+    "title": "Start up",
+    "content": "it was fine, typical start up of a course in my opinion, we did some introductions and the way this 'seminar' is built up. We did some introductions within the support groups and had a bit of a chat up. Course wise I primarily did the setup for the subjects and started creating some functions for the data cleaning.",
+    "rating": 7
+  },
+  {
+    "date": "2021-10-26",
+    "title": "nvt",
+    "content": "Kiara uitgelegd hoe het zit met require paden en vervolgens een poging gedaan om verder te werken aan de functional programming patterns om de dataset op te schonen. Vandaag had ik moeite met het bedenken van logica omdat ik eigenlijk ieder object wil opschonen. Ik denk dat ik wellicht de theorie over de functional programming paradigm opnieuw moet doorlezen en een refresh course moet volgen.",
+    "rating": 7
+  }
+]
+```
