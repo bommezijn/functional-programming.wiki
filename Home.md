@@ -6,5 +6,5 @@ Here you will find my process and journey to learn more about functional program
 ## Table of content
 
 1. [Process]()
-1. [Functional Programming]()
-1. [Journal]()
+1. [Functional Programming](https://github.com/bommezijn/functional-programming/wiki/Functional-Programming)
+1. [Journal](https://github.com/bommezijn/functional-programming/wiki/process)
