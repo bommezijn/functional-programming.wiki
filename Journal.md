@@ -40,3 +40,35 @@ fetch(URL)
 ## Workshop Documentatie 📝
 Later die dag heb ik een workshop gevolgd van [Deanna Bosschert](https://github.com/deannabosschert) over het schrijven van documentatie, readme, en dergelijke. dit was waardevol in de zin van dat het helpt om te schrijven van wat je wilt in plaats van dat je achteraf schrijft. Hier had ik notities over geschreven in notion, eigenlijk een beetje meeschrijven.
 
+## Avond 🌚
+
+Thuis ben ik nog verder aan de slag gegaan op een groot scherm, zo heb ik de utility functies opgesplitst in een eigen module en deze geimporteerd zodat de index.js opgeschoond is.
+
+```js
+//72 regels code naar 8 regels code.
+// index.js
+const utilities = require('./modules/util')
+
+//util.js
+exports.getSpecificDataValue = getSpecificDataValue;
+//... andere functies
+```
+
+Vervolgens heb ik nog gekeken naar linters en formatters. Zodat ik een specifieke stijl code heb en ervoor zorg dat ik minder errors en fouten maak tijdens het schrijven van code. De top 5 meest bekende linters zijn;
+1. [eslint](https://github.com/eslint/eslint) Pluggable linter die configurable is naar jouw wensen (of die van een bedrijf)
+1. [prettier](https://github.com/prettier/prettier) opinionated code formatter, formateert jouw codebase voor een consistente stijl.
+1. [standard](https://github.com/standard/standard) Standard een style guide, linter en formatter in één. heeft een eigen mening zonder dat je keuzes hoeft te maken.
+1. [XO](https://github.com/xojs/xo) JS/TS linter (ESLint wrapper) met een eigen opinie. Geeft de gebruiker nog wel de keuze om het zelf te configureren.
+1. [jshint](https://github.com/jshint/jshint) Flexible JS linter alternative for JSLint (stricter)
+
+Na het lezen van de documentatie en de keuze te hebben gemaakt dat ik zelf geen configuratie wil maken voor JS, kies ik voor **Standard JS linting.**
+```bash
+  $ npm install standard --save-dev
+  # To use standard locally
+  $ npx standard
+  # Otherwise 
+  $ standard
+  # After creating a script
+  $ npm run lint
+```
+Om het mijzelf hierna ook nog een stuk makkelijker te maken heb ik ook de [VSCode plugin](https://marketplace.visualstudio.com/items?itemName=standard.vscode-standard) geinstalleerd. Alleen deze heb ik nog visueel niet werkend gekregen.
