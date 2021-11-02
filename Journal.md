@@ -147,3 +147,35 @@ const getData = async (url) => {
     //...
   }
 ```
+
+Nu ik een enkele film terug kan krijgen kan ik gaan kijken naar data dat interessanter is, wellicht een array van data waar ik conclusies op kan loslaten. Hiervoor dacht ik aan een aantal films van een genre of de huidige die spelen. Ik heb de documentatie gelezen van TMDB en kwam erachter dat huidige listings het makkelijkst is `${url}/movie/now_playing`. Wel moet ik opletten dat ik nodemon niet laat draaien want anders ben ik wel erg snel door mijn amount of requests heen.
+
+```JS
+const getCurrentlyPlaying = () => {
+  utilities.getData(URL)
+    .then(data => {
+      console.log(data.results)
+    })
+}
+/*
+// RETURNS
+[
+  {
+    adult: false,
+    backdrop_path: '/eENEf62tMXbhyVvdcXlnQz2wcuT.jpg',
+    genre_ids: [ 878, 28 ],
+    id: 580489,
+    original_language: 'en',
+    original_title: 'Venom: Let There Be Carnage',
+    overview: 'After finding a host body in investigative reporter Eddie Brock, the alien symbiote must face a new enemy, Carnage, the alter ego of serial killer Cletus Kasady.',
+    popularity: 6242.42,
+    poster_path: '/rjkmN1dniUHVYAtwuV3Tji7FsDO.jpg',
+    release_date: '2021-09-30',
+    title: 'Venom: Let There Be Carnage',
+    video: false,
+    vote_average: 6.9,
+    vote_count: 1412
+  },
+  ...
+*/
+```
