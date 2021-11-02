@@ -158,7 +158,6 @@ const getCurrentlyPlaying = () => {
       console.log(data.results)
     })
 }
-/*
 // RETURNS
 [
   {
@@ -177,8 +176,7 @@ const getCurrentlyPlaying = () => {
     vote_average: 6.9,
     vote_count: 1412
   },
-  ...
-*/
+  // ...
 ```
 
 
