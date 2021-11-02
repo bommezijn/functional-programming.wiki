@@ -101,3 +101,47 @@ Tussendoor heb ik ook ontdekt waarom regelmatig de foutmelding `TypeError: strin
     persoon met oogkleur groen vind zuivel product melk lekker in west wind
   */
 ```
+
+### API playtime🎥
+Met een bemachtigde API key ben ik mijn fetch poging modulair aan het maken. Omdat het een API is met een key heb ik eerst de package [dotenv](https://www.npmjs.com/package/dotenv) geinstalleerd, de reden hiervoor is omdat je sleutels veilig wilt stellen en niet delen met anderen. hiervoor gebruik je environment variabelen.
+
+**Belangrijk: vergeet niet je .env bestand in .gitignore te plaatsen**
+
+```BASH
+#Variable name and data
+API_KEY=12345EENAPIKEYVALUESECRET
+```
+En het gebruik van de env variabelen:
+```js
+require('dotenv').config()
+
+console.log(process.env.API_KEY)
+// returns 12345EENAPIKEYVALUESECRET
+```
+Vervolgens kan je dit dan gebruiken om data te fetchen van een API.
+```JS
+const getData = async (url) => {
+  return await fetch(url) // `https://www.api.com/3/something?apikey=${process.env.API_KEY`
+  .then(response => response.JSON()) //transforms and clean the response up so you see your requested data instead of API response
+  .then(data => console.log(data))
+  .catch(error => console.error(error))
+}
+
+//Returns a (or an array of) data object response(s)
+  {
+    adult: false,
+    backdrop_path: '/3nv2TEz2u178xPXzdKlZdUh5uOI.jpg',
+    belongs_to_collection: null,
+    budget: 63000000,
+    genres: [ { id: 18, name: 'Drama' } ],
+    homepage: 'http://www.foxmovies.com/movies/fight-club',
+    id: 550,
+    imdb_id: 'tt0137523',
+    original_language: 'en',
+    original_title: 'Fight Club',
+    overview: 'A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground "fight clubs" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.',
+    popularity: 54.464,
+    poster_path: '/a26cQPRhJPX6GbWfQbvZdrrp9j9.jpg'
+    //...
+  }
+```
