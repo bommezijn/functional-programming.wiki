@@ -26,9 +26,11 @@ Daarnaast bedacht ik ook dat ik op productie firma kan kwantificeren, welke firm
 ## Andere helpen 👩‍👩‍👦‍👦
 Vervolgens heb ik anderen geholpen met het probleem van node-fetch, dit is omdat node-fetch met import wilt werken en een nieuwere update van Node waardoor je node engine ook foutmeldingen geeft. IPV je package.json aan te passen om modules toe te laten kan je ook simpelweg de package [cross-fetch](https://www.npmjs.com/package/cross-fetch) gebruiken.
 
-```js npm i cross-fetch ```
+```JS
+ npm i cross-fetch 
+ ```
 
-```js
+```JS
 const fetch = require('cross-fetch')
 fetch(URL)
   .then(response => response.json())
