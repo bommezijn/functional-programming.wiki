@@ -81,7 +81,7 @@ De dag begon met een ASYNC AWAIT les van Joost Faber, maar dit werd eerder een l
 ## Zelfstudie 💆🏻‍♂️
 Deze promise heb ik uitgebreid om een verhaal te schrijven met de data die ik krijg van de dataset, deze data sla ik op in een persoon object waardoor ik dit makkelijker kan oproepen.
 
-Tussendoor heb ik ook ontdekt waarom regelmatig de foutmelding _TypeError: string.toLowerCase <sup>(of .replaceALL)</sup>_ kreeg, dit heeft te maken dat mijn functie wel de string format wilt converteren maar doet dit niet meer wanneer een andere datatype langs komt. Dit heb ik opgelost door een typecheck uit te voeren.
+Tussendoor heb ik ook ontdekt waarom regelmatig de foutmelding `TypeError: string.toLowerCase is not a function` krijg, dit heeft te maken dat mijn functie wel de string format wilt converteren maar doet dit niet meer wanneer een andere datatype langs komt. Dit heb ik opgelost door een typecheck uit te voeren.
 ```JS
   const person = {
     oogkleur: object['Wat is je oogkleur?'],
