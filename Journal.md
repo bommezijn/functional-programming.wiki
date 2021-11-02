@@ -73,4 +73,31 @@ Na het lezen van de documentatie en de keuze te hebben gemaakt dat ik zelf geen 
 ```
 Om het mijzelf hierna ook nog een stuk makkelijker te maken heb ik ook de [VSCode plugin](https://marketplace.visualstudio.com/items?itemName=standard.vscode-standard) geinstalleerd. Alleen deze heb ik nog visueel niet werkend gekregen.
 
-# 2 11 2021
+# 2/11/2021 📅
+
+## Workshop ASYNC van Joost Faber
+De dag begon met een ASYNC AWAIT les van Joost Faber, maar dit werd eerder een les over asynchronous code met XML requests, promises, callbacks en hoe dit op onderliggende niveau werkt. Dit werd in het nieuwe FDnD lokaal gegeven. Voor mij was dit een goeie refresher voor asynchronous code en gaf de motivatie om de promises te schrijven.
+
+## Zelfstudie 💆🏻‍♂️
+Deze promise heb ik uitgebreid om een verhaal te schrijven met de data die ik krijg van de dataset, deze data sla ik op in een persoon object waardoor ik dit makkelijker kan oproepen.
+
+Tussendoor heb ik ook ontdekt waarom regelmatig de foutmelding _TypeError: string.toLowerCase <sup>(of .replaceALL)</sup>_ kreeg, dit heeft te maken dat mijn functie wel de string format wilt converteren maar doet dit niet meer wanneer een andere datatype langs komt. Dit heb ik opgelost door een typecheck uit te voeren.
+```JS
+  const person = {
+    oogkleur: object['Wat is je oogkleur?'],
+    zuivel: object['Wat is je favoriete zuivelproduct?'],
+    wind: object['Wat is je favoriete windrichting?']
+  }
+
+  // Result
+  // { oogkleur: 'bruin', zuivel: 'melk', wind: 'oost' },
+  // { oogkleur: 'blauw', zuivel: 'kaas', wind: 'zuid' },
+  // { oogkleur: 'groen', zuivel: 'melk', wind: 'west' },
+  //...
+  
+  /* Console.log()
+    persoon met oogkleur bruin vind zuivel product melk lekker in oost wind
+    persoon met oogkleur blauw vind zuivel product kaas lekker in zuid wind
+    persoon met oogkleur groen vind zuivel product melk lekker in west wind
+  */
+```
