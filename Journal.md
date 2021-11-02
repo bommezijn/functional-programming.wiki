@@ -72,3 +72,5 @@ Na het lezen van de documentatie en de keuze te hebben gemaakt dat ik zelf geen 
   $ npm run lint
 ```
 Om het mijzelf hierna ook nog een stuk makkelijker te maken heb ik ook de [VSCode plugin](https://marketplace.visualstudio.com/items?itemName=standard.vscode-standard) geinstalleerd. Alleen deze heb ik nog visueel niet werkend gekregen.
+
+# 2 11 2021
