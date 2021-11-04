@@ -9,6 +9,7 @@
   - [Workshop ASYNC van Joost Faber](#workshop-async-van-joost-faber)
   - [Zelfstudie 💆🏻‍♂️](#zelfstudie-️)
     - [API playtime🎥](#api-playtime)
+- [4/11/2021 📅](#4112021-)
 - [OLD](#old)
 
 ## TL;DR
@@ -191,7 +192,12 @@ const getCurrentlyPlaying = () => {
   // ...
 ```
 
+## 4/11/2021 📅
+Vandaag een beetje puntjes op de i plaatsen, ervoor zorgen dat ik redelijk content ben met wat ik heb geschreven en de wiki op orde heb staan. Zo ben ik voornamelijk mijn `async/await` functies aan het herschrijven zodat het niet een mix is van promise chaining en async. Dit heb ik vervolgens ook met de [`getData()`]() functie gedaan zodat het er schoner uitziet.
 
+[Old version where async is mixed with .then](https://github.com/bommezijn/functional-programming/commit/4841b292039085a24ac69a39c21f34c5623857c5#diff-fe04a32772b5159862985b3c8c4d211c6e5d76b21499d2647dbf8aad8c8308d9)
+
+https://github.com/bommezijn/functional-programming/blob/d1ec73567484fc4e0ce4192e0a60585edfec5441/modules/util.js#L12-L19
 ## OLD
 ```JSON
 [
