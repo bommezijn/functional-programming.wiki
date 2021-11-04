@@ -1,15 +1,40 @@
 # Functional Programming
+<!-- 
+>_Functional programming is a programming paradigm where programs are constructed by applying and composing functions._
+> -Wikipedia, 2021
+## What is functional programming
+Modern programming kan je eigenlijk categoriseren in twee categorieen, imperative en declarative. Dan zal je waarschijnlijk denken waar gaat dit over, maar om het simpel te benoemen, het is de manier een programma word geschreven, Javascript is een van de talen die beide toelaten... En hierom kan je dus ook de paradigma functional programming toepassen op JavaScript.
+
+De paradigma wordt geschreven door enkele principes toe te passen waardoor je schaalbare, herbruikbare, leesbare maar ook betere code schrijft.
+
+Enkele onderwerpen en principes zijn van belang om functioneel te kunnen programmeren.
+
+1. First-class objects
+2. Pure functions
+3. Higher-Order functions
+4. Composition
+5. Verschil tussen declarative en imperative
+6. Immutability
+
+## First-Class Objects
+First-class objects zijn in feite eigenlijk functies, een ander woord hiervoor is ook 'First-class citizens'. Dit betekent dat we functies kunenn gebruiken op dezelfde manier dat wij variabelen gebruiken.
+```JS
+  const telOp = (b, c) => b + c;
+  const result = telOp(2,3);
+  const hertelling = (b,c, telop) => telop(b,c)
+``` -->
+
+
 
 **Table of content**
- - [What is functional programming](#what-is-functional-programming)
- - [Higher order functions](#higher-order-functions)
- - [(Im)pure functions](#impure-functions)
- - [Immutable Data](#immutable-Data)
- - [Composition](#composition)
- - [Currying](#currying)
- - [Bibliography](#bibliography)
-
-
+- [Functional Programming](#functional-programming)
+  - [What is functional programming](#what-is-functional-programming)
+  - [First-Class Objects](#first-class-objects)
+    - [(im)Pure Functions](#impure-functions)
+    - [Immutable Data](#immutable-data)
+    - [Composition](#composition)
+    - [Currying](#currying)
+  - [bibliography](#bibliography)
 ## What is functional Programming
 
 Modern programming falls into two categories, Imperative (procedural) and declarative (functional).
