@@ -194,10 +194,52 @@ const getCurrentlyPlaying = () => {
 
 ## 4/11/2021 📅
 Vandaag een beetje puntjes op de i plaatsen, ervoor zorgen dat ik redelijk content ben met wat ik heb geschreven en de wiki op orde heb staan. Zo ben ik voornamelijk mijn `async/await` functies aan het herschrijven zodat het niet een mix is van promise chaining en async. Dit heb ik vervolgens ook met de [`getData()`]() functie gedaan zodat het er schoner uitziet.
+From
+```JS
+const getData = async (URL) => {
+  return await fetch(URL)
+    .then(response => response.json())
+    .catch(error => console.error(error))
+}
+//https://github.com/bommezijn/functional-programming/commit/4841b292039085a24ac69a39c21f34c5623857c5#diff-fe04a32772b5159862985b3c8c4d211c6e5d76b21499d2647dbf8aad8c8308d9
+```
+To
+```JS
+const getData = async (URL) => {
+  try {
+    let response = await fetch(URL)
+    return response.json()
+  } catch (error) {
+    console.error(error)
+  }
+}
+// https://github.com/bommezijn/functional-programming/blob/d1ec73567484fc4e0ce4192e0a60585edfec5441/modules/util.js#L12-L19
+```
 
-[Old version where async is mixed with .then](https://github.com/bommezijn/functional-programming/commit/4841b292039085a24ac69a39c21f34c5623857c5#diff-fe04a32772b5159862985b3c8c4d211c6e5d76b21499d2647dbf8aad8c8308d9)
+Hierna zat ik te denken van is wat ik nu heb aan code wel voldoende dus ben naar Vincent gegaan om zijn advies te vragen hier kwam eigenlijk op neer dat het eigenlijk vooral belangrijk is dat je met verschillende type data hebt gewerkt. Dit klinkt nu ik het van een ander hoor eigenlijk vrijwel logisch.
 
-https://github.com/bommezijn/functional-programming/blob/d1ec73567484fc4e0ce4192e0a60585edfec5441/modules/util.js#L12-L19
+Hierom besloot ik de date aan te passen indien deze in een amerikaanse formaat staat (dit gebeurt in mijn dataset).
+Mijn uiteindelijke solutie hiervoor zijn twee functies. één kijkt als het een geldige data formaat is, en de tweede manipuleert het naar een locale date formaat.
+```JS
+
+const isDate = (date) => {
+  return (new Date(date) !== "Invalid Date") && !isNaN(new Date(date));
+}
+
+/**
+ * @title Convert date format to local date format.
+ * @param {Date} date Date written in any manner, returns date in local date format. 
+ * @returns {String} local date format in the datatype string
+ */
+const toLocalDateFormat = (date) => {
+  let checkDate = new Date(date)
+  return isDate(checkDate) ? checkDate.toLocaleDateString() : checkDate
+} 
+/* Old vs new
+https://github.com/bommezijn/functional-programming/commit/dab842012233495aa16ba52a4235116197b5d677
+*/
+```
+
 ## OLD
 ```JSON
 [
