@@ -240,6 +240,8 @@ https://github.com/bommezijn/functional-programming/commit/dab842012233495aa16ba
 */
 ```
 
+Vervolgens heb ik ook een pagina geschreven over het opschonen van data. Deze kan je vinden in de wiki onder de pagina [sanitize-data](https://github.com/bommezijn/functional-programming/wiki/sanitize-data). Hier kan je eigenlijk de voornaamste functies vinden die de dataset opschonen naar een uniforme manier.
+
 ## OLD
 ```JSON
 [
