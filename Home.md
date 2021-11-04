@@ -6,4 +6,5 @@ Hier zal je mijn proces lezen en wat functional programming inhoudt.
 ## Table of content
 
 1. [Functional Programming](https://github.com/bommezijn/functional-programming/wiki/Functional-Programming)
-1. [Journal](https://github.com/bommezijn/functional-programming/wiki/journal)
+2. [Sanitizing data](https://github.com/bommezijn/functional-programming/wiki/sanitize-data)
+3. [Journal](https://github.com/bommezijn/functional-programming/wiki/journal)
